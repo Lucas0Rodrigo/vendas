@@ -141,9 +141,9 @@
      "q": 1
     }
    ],
-   "paid": false,
-   "method": "",
-   "paidDate": "",
+   "paid": true,
+   "method": "Pix",
+   "paidDate": "2026-11-29",
    "delivered": true
   },
   {
