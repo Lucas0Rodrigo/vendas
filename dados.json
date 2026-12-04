@@ -34,7 +34,7 @@
     "Dois Amores",
     "70% Cacau"
    ],
-   "e": 1
+   "e": 0
   },
   {
    "n": 5,
@@ -189,6 +189,21 @@
    "paid": true,
    "method": "Pix",
    "paidDate": "2026-11-26",
+   "delivered": true
+  },
+  {
+   "id": 1796350307934,
+   "buyer": "Lucas",
+   "date": "2026-12-04",
+   "items": [
+    {
+     "k": 4,
+     "q": 1
+    }
+   ],
+   "paid": true,
+   "method": "Pix",
+   "paidDate": "2026-12-04",
    "delivered": true
   }
  ],
